@@ -21,7 +21,7 @@
 	</file>
 	<file path="memoir-2.xhtml">
 		<ignore code="t-017">
-			<line>570</line>
+			<line>626</line>
 			<reason>The title of the book “What Is Property?” has a quotation mark.</reason>
 		</ignore>
 	</file>
