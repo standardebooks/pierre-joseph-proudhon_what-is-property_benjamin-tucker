@@ -55,7 +55,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://en.wikisource.org/wiki/What_is_Property%3F</dc:source>
 		<dc:source>https://archive.org/details/what-is-property</dc:source>
-		<meta property="schema:wordCount">145861</meta>
+		<meta property="schema:wordCount">145808</meta>
 		<meta property="schema:educationalLevel">47.83</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
